@@ -1,0 +1,116 @@
+[0.000000] (-) TimerEvent: {}
+[0.001876] (prp_project) JobQueued: {'identifier': 'prp_project', 'dependencies': OrderedDict()}
+[0.001955] (prp_project) JobStarted: {'identifier': 'prp_project'}
+[0.014432] (prp_project) JobProgress: {'identifier': 'prp_project', 'progress': 'cmake'}
+[0.018792] (prp_project) Command: {'cmd': ['/usr/bin/cmake', '/home/stanik/PRP/4_ros_w2', '-DCMAKE_INSTALL_PREFIX=/home/stanik/PRP/4_ros_w2/install/prp_project'], 'cwd': '/home/stanik/PRP/4_ros_w2/build/prp_project', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'stanik'), ('SHLVL', '1'), ('WT_PROFILE_ID', '{4ff56d04-d9cf-57ea-bae2-ad396374e7e3}'), ('HOME', '/home/stanik'), ('OLDPWD', '/home/stanik/PRP'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('LOGNAME', 'stanik'), ('NAME', 'Stanik-PC'), ('WSL_INTEROP', '/run/WSL/3883_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('TERM', 'xterm-256color'), ('PATH', '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/d/Programs/SDK/Python/3.14/Scripts/:/mnt/d/Programs/SDK/Python/3.14/:/mnt/d/Programs/SDK/Java/jdk-liberica/bin/:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/d/Programs/VS Code/bin:/mnt/c/Program Files/dotnet/:/mnt/d/Programs/MATLAB/R2025b/bin:/mnt/d/Programs/WinSCP/:/mnt/d/Programs/MiKTeX/miktex/bin/x64/:/mnt/d/Programs/SDK/VisualStudio/CMake/bin:/mnt/d/Programs/SDK/Model/Ghostscript/bin:/mnt/d/Programs/SDK/Python/3.13/Scripts/:/mnt/d/Programs/SDK/Python/3.13/:/mnt/d/Programs/VirtualBox/:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/d/Programs/SDK/Node.js/:/mnt/d/Programs/Git/cmd:/mnt/d/Programs/GnuPG/bin:/mnt/c/Users/Stanik/scoop/apps/python313/current/Scripts:/mnt/c/Users/Stanik/scoop/apps/python313/current:/mnt/c/Users/Stanik/scoop/shims:/mnt/c/Users/Stanik/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/Stanik/AppData/Local/Python/bin:/mnt/c/Users/Stanik/AppData/Local/GitHubDesktop/bin:/mnt/c/Users/Stanik/AppData/Roaming/Python/Python314/Scripts:/mnt/c/Users/Stanik/AppData/Roaming/npm:/snap/bin'), ('WT_SESSION', '91303c43-b021-4ad5-b6fe-dc2d08c0cb39'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/stanik/PRP/4_ros_w2/build/prp_project'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', 'WT_SESSION:WT_PROFILE_ID:')]), 'shell': False}
+[0.099529] (-) TimerEvent: {}
+[0.200081] (-) TimerEvent: {}
+[0.300844] (-) TimerEvent: {}
+[0.401674] (-) TimerEvent: {}
+[0.502578] (-) TimerEvent: {}
+[0.548001] (prp_project) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.602870] (-) TimerEvent: {}
+[0.703516] (-) TimerEvent: {}
+[0.804208] (-) TimerEvent: {}
+[0.905307] (-) TimerEvent: {}
+[1.006069] (-) TimerEvent: {}
+[1.106918] (-) TimerEvent: {}
+[1.207686] (-) TimerEvent: {}
+[1.308543] (-) TimerEvent: {}
+[1.409222] (-) TimerEvent: {}
+[1.509755] (-) TimerEvent: {}
+[1.610441] (-) TimerEvent: {}
+[1.711197] (-) TimerEvent: {}
+[1.812238] (-) TimerEvent: {}
+[1.913029] (-) TimerEvent: {}
+[1.960860] (prp_project) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[2.013751] (-) TimerEvent: {}
+[2.115054] (-) TimerEvent: {}
+[2.216371] (-) TimerEvent: {}
+[2.317852] (-) TimerEvent: {}
+[2.419242] (-) TimerEvent: {}
+[2.520225] (-) TimerEvent: {}
+[2.620975] (-) TimerEvent: {}
+[2.722342] (-) TimerEvent: {}
+[2.823823] (-) TimerEvent: {}
+[2.879000] (prp_project) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[2.924481] (-) TimerEvent: {}
+[3.025269] (-) TimerEvent: {}
+[3.126678] (-) TimerEvent: {}
+[3.227827] (-) TimerEvent: {}
+[3.328316] (-) TimerEvent: {}
+[3.366894] (prp_project) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[3.375939] (prp_project) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[3.377431] (prp_project) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[3.378346] (prp_project) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[3.384502] (prp_project) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[3.428393] (-) TimerEvent: {}
+[3.528817] (-) TimerEvent: {}
+[3.629371] (-) TimerEvent: {}
+[3.729884] (-) TimerEvent: {}
+[3.830358] (-) TimerEvent: {}
+[3.837928] (prp_project) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[3.847760] (prp_project) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[3.848165] (prp_project) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[3.849216] (prp_project) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[3.930543] (-) TimerEvent: {}
+[4.030973] (-) TimerEvent: {}
+[4.131441] (-) TimerEvent: {}
+[4.231940] (-) TimerEvent: {}
+[4.332402] (-) TimerEvent: {}
+[4.432981] (-) TimerEvent: {}
+[4.533558] (-) TimerEvent: {}
+[4.634083] (-) TimerEvent: {}
+[4.734623] (-) TimerEvent: {}
+[4.835143] (-) TimerEvent: {}
+[4.935603] (-) TimerEvent: {}
+[5.036207] (-) TimerEvent: {}
+[5.136694] (-) TimerEvent: {}
+[5.237317] (-) TimerEvent: {}
+[5.337879] (-) TimerEvent: {}
+[5.438440] (-) TimerEvent: {}
+[5.538962] (-) TimerEvent: {}
+[5.639504] (-) TimerEvent: {}
+[5.739969] (-) TimerEvent: {}
+[5.840445] (-) TimerEvent: {}
+[5.940938] (-) TimerEvent: {}
+[6.041486] (-) TimerEvent: {}
+[6.141979] (-) TimerEvent: {}
+[6.242556] (-) TimerEvent: {}
+[6.343051] (-) TimerEvent: {}
+[6.443602] (-) TimerEvent: {}
+[6.544115] (-) TimerEvent: {}
+[6.644580] (-) TimerEvent: {}
+[6.745247] (-) TimerEvent: {}
+[6.845793] (-) TimerEvent: {}
+[6.946343] (-) TimerEvent: {}
+[7.046945] (-) TimerEvent: {}
+[7.147502] (-) TimerEvent: {}
+[7.247944] (-) TimerEvent: {}
+[7.348423] (-) TimerEvent: {}
+[7.449026] (-) TimerEvent: {}
+[7.549653] (-) TimerEvent: {}
+[7.650223] (-) TimerEvent: {}
+[7.662639] (prp_project) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:8 (find_package):\n'}
+[7.663009] (prp_project) StderrLine: {'line': b'  By not providing "Findament_cmake.cmake" in CMAKE_MODULE_PATH this project\n'}
+[7.663275] (prp_project) StderrLine: {'line': b'  has asked CMake to find a package configuration file provided by\n'}
+[7.663413] (prp_project) StderrLine: {'line': b'  "ament_cmake", but CMake did not find one.\n'}
+[7.663715] (prp_project) StderrLine: {'line': b'\n'}
+[7.663859] (prp_project) StderrLine: {'line': b'  Could not find a package configuration file provided by "ament_cmake" with\n'}
+[7.664002] (prp_project) StderrLine: {'line': b'  any of the following names:\n'}
+[7.664103] (prp_project) StderrLine: {'line': b'\n'}
+[7.664221] (prp_project) StderrLine: {'line': b'    ament_cmakeConfig.cmake\n'}
+[7.664320] (prp_project) StderrLine: {'line': b'    ament_cmake-config.cmake\n'}
+[7.664417] (prp_project) StderrLine: {'line': b'\n'}
+[7.664511] (prp_project) StderrLine: {'line': b'  Add the installation prefix of "ament_cmake" to CMAKE_PREFIX_PATH or set\n'}
+[7.664623] (prp_project) StderrLine: {'line': b'  "ament_cmake_DIR" to a directory containing one of the above files.  If\n'}
+[7.664739] (prp_project) StderrLine: {'line': b'  "ament_cmake" provides a separate development package or SDK, be sure it\n'}
+[7.664859] (prp_project) StderrLine: {'line': b'  has been installed.\n'}
+[7.665082] (prp_project) StderrLine: {'line': b'\n'}
+[7.665505] (prp_project) StderrLine: {'line': b'\x1b[0m\n'}
+[7.665622] (prp_project) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[7.665748] (prp_project) StdoutLine: {'line': b'See also "/home/stanik/PRP/4_ros_w2/build/prp_project/CMakeFiles/CMakeOutput.log".\n'}
+[7.670563] (prp_project) CommandEnded: {'returncode': 1}
+[7.740262] (prp_project) JobEnded: {'identifier': 'prp_project', 'rc': 1}
+[7.750834] (-) TimerEvent: {}
+[7.751783] (-) EventReactorShutdown: {}

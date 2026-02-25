@@ -1,0 +1,33 @@
+[0.024s] Invoking command in '/home/stanik/PRP/4_ros_w2/build/prp_project': /usr/bin/cmake /home/stanik/PRP/4_ros_w2 -DCMAKE_INSTALL_PREFIX=/home/stanik/PRP/4_ros_w2/install/prp_project
+[0.546s] -- The C compiler identification is GNU 11.4.0
+[1.959s] -- The CXX compiler identification is GNU 11.4.0
+[2.877s] -- Detecting C compiler ABI info
+[3.365s] -- Detecting C compiler ABI info - done
+[3.374s] -- Check for working C compiler: /usr/bin/cc - skipped
+[3.376s] -- Detecting C compile features
+[3.376s] -- Detecting C compile features - done
+[3.383s] -- Detecting CXX compiler ABI info
+[3.836s] -- Detecting CXX compiler ABI info - done
+[3.846s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[3.846s] -- Detecting CXX compile features
+[3.847s] -- Detecting CXX compile features - done
+[7.661s] [31mCMake Error at CMakeLists.txt:8 (find_package):
+[7.661s]   By not providing "Findament_cmake.cmake" in CMAKE_MODULE_PATH this project
+[7.661s]   has asked CMake to find a package configuration file provided by
+[7.662s]   "ament_cmake", but CMake did not find one.
+[7.662s] 
+[7.662s]   Could not find a package configuration file provided by "ament_cmake" with
+[7.662s]   any of the following names:
+[7.662s] 
+[7.662s]     ament_cmakeConfig.cmake
+[7.662s]     ament_cmake-config.cmake
+[7.662s] 
+[7.663s]   Add the installation prefix of "ament_cmake" to CMAKE_PREFIX_PATH or set
+[7.663s]   "ament_cmake_DIR" to a directory containing one of the above files.  If
+[7.663s]   "ament_cmake" provides a separate development package or SDK, be sure it
+[7.663s]   has been installed.
+[7.663s] 
+[7.664s] [0m
+[7.664s] -- Configuring incomplete, errors occurred!
+[7.664s] See also "/home/stanik/PRP/4_ros_w2/build/prp_project/CMakeFiles/CMakeOutput.log".
+[7.669s] Invoked command in '/home/stanik/PRP/4_ros_w2/build/prp_project' returned '1': /usr/bin/cmake /home/stanik/PRP/4_ros_w2 -DCMAKE_INSTALL_PREFIX=/home/stanik/PRP/4_ros_w2/install/prp_project

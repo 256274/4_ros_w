@@ -1,0 +1,2 @@
+Invoking command in '/home/stanik/PRP/4_ros_w2/build/prp_project': /usr/bin/cmake /home/stanik/PRP/4_ros_w2 -DCMAKE_INSTALL_PREFIX=/home/stanik/PRP/4_ros_w2/install/prp_project
+Invoked command in '/home/stanik/PRP/4_ros_w2/build/prp_project' returned '1': /usr/bin/cmake /home/stanik/PRP/4_ros_w2 -DCMAKE_INSTALL_PREFIX=/home/stanik/PRP/4_ros_w2/install/prp_project

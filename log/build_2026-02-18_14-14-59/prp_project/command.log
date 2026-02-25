@@ -1,0 +1,4 @@
+Invoking command in '/home/stanik/PRP/4_ros_w2/build/prp_project': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/stanik/PRP/4_ros_w2/build/prp_project -- -j12 -l12
+Invoked command in '/home/stanik/PRP/4_ros_w2/build/prp_project' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/stanik/PRP/4_ros_w2/build/prp_project -- -j12 -l12
+Invoking command in '/home/stanik/PRP/4_ros_w2/build/prp_project': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/stanik/PRP/4_ros_w2/build/prp_project
+Invoked command in '/home/stanik/PRP/4_ros_w2/build/prp_project' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/stanik/PRP/4_ros_w2/build/prp_project

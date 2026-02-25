@@ -1,0 +1,24 @@
+[35m[1mConsolidate compiler generated dependencies of target prp_project[0m
+[35m[1mConsolidate compiler generated dependencies of target example[0m
+[ 16%] [32mBuilding CXX object CMakeFiles/prp_project.dir/src/main.cpp.o[0m
+[ 66%] Built target example
+[ 83%] [32m[1mLinking CXX executable prp_project[0m
+[100%] Built target prp_project
+-- Install configuration: ""
+-- Installing: /home/stanik/PRP/4_ros_w2/install/prp_project/lib/prp_project/prp_project
+-- Set runtime path of "/home/stanik/PRP/4_ros_w2/install/prp_project/lib/prp_project/prp_project" to ""
+-- Up-to-date: /home/stanik/PRP/4_ros_w2/install/prp_project/share/ament_index/resource_index/package_run_dependencies/prp_project
+-- Up-to-date: /home/stanik/PRP/4_ros_w2/install/prp_project/share/ament_index/resource_index/parent_prefix_path/prp_project
+-- Up-to-date: /home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/environment/ament_prefix_path.sh
+-- Up-to-date: /home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/environment/path.sh
+-- Up-to-date: /home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/environment/path.dsv
+-- Up-to-date: /home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/local_setup.bash
+-- Up-to-date: /home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/local_setup.sh
+-- Up-to-date: /home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/local_setup.zsh
+-- Up-to-date: /home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/local_setup.dsv
+-- Installing: /home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/package.dsv
+-- Up-to-date: /home/stanik/PRP/4_ros_w2/install/prp_project/share/ament_index/resource_index/packages/prp_project
+-- Up-to-date: /home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/cmake/prp_projectConfig.cmake
+-- Up-to-date: /home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/cmake/prp_projectConfig-version.cmake
+-- Up-to-date: /home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/package.xml

@@ -1,0 +1,28 @@
+[0.035s] Invoking command in '/home/stanik/PRP/4_ros_w2/build/prp_project': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/stanik/PRP/4_ros_w2/build/prp_project -- -j12 -l12
+[0.167s] [35m[1mConsolidate compiler generated dependencies of target prp_project[0m
+[0.167s] [35m[1mConsolidate compiler generated dependencies of target example[0m
+[0.200s] [ 16%] [32mBuilding CXX object CMakeFiles/prp_project.dir/src/main.cpp.o[0m
+[0.209s] [ 66%] Built target example
+[19.836s] [ 83%] [32m[1mLinking CXX executable prp_project[0m
+[21.273s] [100%] Built target prp_project
+[21.315s] Invoked command in '/home/stanik/PRP/4_ros_w2/build/prp_project' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/stanik/PRP/4_ros_w2/build/prp_project -- -j12 -l12
+[21.344s] Invoking command in '/home/stanik/PRP/4_ros_w2/build/prp_project': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/stanik/PRP/4_ros_w2/build/prp_project
+[21.366s] -- Install configuration: ""
+[21.368s] -- Installing: /home/stanik/PRP/4_ros_w2/install/prp_project/lib/prp_project/prp_project
+[21.384s] -- Set runtime path of "/home/stanik/PRP/4_ros_w2/install/prp_project/lib/prp_project/prp_project" to ""
+[21.385s] -- Up-to-date: /home/stanik/PRP/4_ros_w2/install/prp_project/share/ament_index/resource_index/package_run_dependencies/prp_project
+[21.385s] -- Up-to-date: /home/stanik/PRP/4_ros_w2/install/prp_project/share/ament_index/resource_index/parent_prefix_path/prp_project
+[21.386s] -- Up-to-date: /home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/environment/ament_prefix_path.sh
+[21.387s] -- Up-to-date: /home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/environment/ament_prefix_path.dsv
+[21.387s] -- Up-to-date: /home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/environment/path.sh
+[21.387s] -- Up-to-date: /home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/environment/path.dsv
+[21.387s] -- Up-to-date: /home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/local_setup.bash
+[21.388s] -- Up-to-date: /home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/local_setup.sh
+[21.388s] -- Up-to-date: /home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/local_setup.zsh
+[21.389s] -- Up-to-date: /home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/local_setup.dsv
+[21.389s] -- Installing: /home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/package.dsv
+[21.389s] -- Up-to-date: /home/stanik/PRP/4_ros_w2/install/prp_project/share/ament_index/resource_index/packages/prp_project
+[21.390s] -- Up-to-date: /home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/cmake/prp_projectConfig.cmake
+[21.390s] -- Up-to-date: /home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/cmake/prp_projectConfig-version.cmake
+[21.390s] -- Up-to-date: /home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/package.xml
+[21.396s] Invoked command in '/home/stanik/PRP/4_ros_w2/build/prp_project' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/stanik/PRP/4_ros_w2/build/prp_project

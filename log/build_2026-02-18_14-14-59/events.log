@@ -1,0 +1,248 @@
+[0.000000] (-) TimerEvent: {}
+[0.002293] (prp_project) JobQueued: {'identifier': 'prp_project', 'dependencies': OrderedDict()}
+[0.002569] (prp_project) JobStarted: {'identifier': 'prp_project'}
+[0.023560] (prp_project) JobProgress: {'identifier': 'prp_project', 'progress': 'cmake'}
+[0.025343] (prp_project) JobProgress: {'identifier': 'prp_project', 'progress': 'build'}
+[0.028627] (prp_project) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/stanik/PRP/4_ros_w2/build/prp_project', '--', '-j12', '-l12'], 'cwd': '/home/stanik/PRP/4_ros_w2/build/prp_project', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'stanik'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('WT_PROFILE_ID', '{4ff56d04-d9cf-57ea-bae2-ad396374e7e3}'), ('HOME', '/home/stanik'), ('OLDPWD', '/home/stanik/PRP'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/stanik/PRP/4_ros_w2/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'stanik'), ('NAME', 'Stanik-PC'), ('WSL_INTEROP', '/run/WSL/3883_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/d/Programs/SDK/Python/3.14/Scripts/:/mnt/d/Programs/SDK/Python/3.14/:/mnt/d/Programs/SDK/Java/jdk-liberica/bin/:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/d/Programs/VS Code/bin:/mnt/c/Program Files/dotnet/:/mnt/d/Programs/MATLAB/R2025b/bin:/mnt/d/Programs/WinSCP/:/mnt/d/Programs/MiKTeX/miktex/bin/x64/:/mnt/d/Programs/SDK/VisualStudio/CMake/bin:/mnt/d/Programs/SDK/Model/Ghostscript/bin:/mnt/d/Programs/SDK/Python/3.13/Scripts/:/mnt/d/Programs/SDK/Python/3.13/:/mnt/d/Programs/VirtualBox/:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/d/Programs/SDK/Node.js/:/mnt/d/Programs/Git/cmd:/mnt/d/Programs/GnuPG/bin:/mnt/c/Users/Stanik/scoop/apps/python313/current/Scripts:/mnt/c/Users/Stanik/scoop/apps/python313/current:/mnt/c/Users/Stanik/scoop/shims:/mnt/c/Users/Stanik/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/Stanik/AppData/Local/Python/bin:/mnt/c/Users/Stanik/AppData/Local/GitHubDesktop/bin:/mnt/c/Users/Stanik/AppData/Roaming/Python/Python314/Scripts:/mnt/c/Users/Stanik/AppData/Roaming/npm:/snap/bin'), ('WT_SESSION', '91303c43-b021-4ad5-b6fe-dc2d08c0cb39'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/stanik/PRP/4_ros_w2/install/prp_project:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/stanik/PRP/4_ros_w2/build/prp_project'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/stanik/PRP/4_ros_w2/install/prp_project:/opt/ros/humble'), ('WSLENV', 'WT_SESSION:WT_PROFILE_ID:')]), 'shell': False}
+[0.099387] (-) TimerEvent: {}
+[0.168873] (prp_project) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target prp_project\x1b[0m\n'}
+[0.169487] (prp_project) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target example\x1b[0m\n'}
+[0.199702] (-) TimerEvent: {}
+[0.202695] (prp_project) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding CXX object CMakeFiles/prp_project.dir/src/main.cpp.o\x1b[0m\n'}
+[0.211156] (prp_project) StdoutLine: {'line': b'[ 66%] Built target example\n'}
+[0.299995] (-) TimerEvent: {}
+[0.400560] (-) TimerEvent: {}
+[0.501245] (-) TimerEvent: {}
+[0.601963] (-) TimerEvent: {}
+[0.702653] (-) TimerEvent: {}
+[0.803302] (-) TimerEvent: {}
+[0.904185] (-) TimerEvent: {}
+[1.004892] (-) TimerEvent: {}
+[1.105580] (-) TimerEvent: {}
+[1.206286] (-) TimerEvent: {}
+[1.307205] (-) TimerEvent: {}
+[1.408080] (-) TimerEvent: {}
+[1.508931] (-) TimerEvent: {}
+[1.609850] (-) TimerEvent: {}
+[1.710593] (-) TimerEvent: {}
+[1.811324] (-) TimerEvent: {}
+[1.912118] (-) TimerEvent: {}
+[2.012933] (-) TimerEvent: {}
+[2.113685] (-) TimerEvent: {}
+[2.214511] (-) TimerEvent: {}
+[2.315293] (-) TimerEvent: {}
+[2.416066] (-) TimerEvent: {}
+[2.516829] (-) TimerEvent: {}
+[2.617619] (-) TimerEvent: {}
+[2.718329] (-) TimerEvent: {}
+[2.819129] (-) TimerEvent: {}
+[2.919966] (-) TimerEvent: {}
+[3.020683] (-) TimerEvent: {}
+[3.121482] (-) TimerEvent: {}
+[3.222250] (-) TimerEvent: {}
+[3.323003] (-) TimerEvent: {}
+[3.423963] (-) TimerEvent: {}
+[3.524753] (-) TimerEvent: {}
+[3.625493] (-) TimerEvent: {}
+[3.726288] (-) TimerEvent: {}
+[3.827031] (-) TimerEvent: {}
+[3.927869] (-) TimerEvent: {}
+[4.028654] (-) TimerEvent: {}
+[4.129419] (-) TimerEvent: {}
+[4.230198] (-) TimerEvent: {}
+[4.330918] (-) TimerEvent: {}
+[4.431728] (-) TimerEvent: {}
+[4.532612] (-) TimerEvent: {}
+[4.633437] (-) TimerEvent: {}
+[4.734147] (-) TimerEvent: {}
+[4.834869] (-) TimerEvent: {}
+[4.935707] (-) TimerEvent: {}
+[5.036480] (-) TimerEvent: {}
+[5.137226] (-) TimerEvent: {}
+[5.238020] (-) TimerEvent: {}
+[5.338783] (-) TimerEvent: {}
+[5.439569] (-) TimerEvent: {}
+[5.540406] (-) TimerEvent: {}
+[5.641115] (-) TimerEvent: {}
+[5.741935] (-) TimerEvent: {}
+[5.842696] (-) TimerEvent: {}
+[5.943474] (-) TimerEvent: {}
+[6.044216] (-) TimerEvent: {}
+[6.144901] (-) TimerEvent: {}
+[6.245655] (-) TimerEvent: {}
+[6.346408] (-) TimerEvent: {}
+[6.447177] (-) TimerEvent: {}
+[6.547957] (-) TimerEvent: {}
+[6.648700] (-) TimerEvent: {}
+[6.751019] (-) TimerEvent: {}
+[6.851722] (-) TimerEvent: {}
+[6.952941] (-) TimerEvent: {}
+[7.053685] (-) TimerEvent: {}
+[7.154462] (-) TimerEvent: {}
+[7.255284] (-) TimerEvent: {}
+[7.356014] (-) TimerEvent: {}
+[7.456779] (-) TimerEvent: {}
+[7.557581] (-) TimerEvent: {}
+[7.658295] (-) TimerEvent: {}
+[7.758939] (-) TimerEvent: {}
+[7.859638] (-) TimerEvent: {}
+[7.960360] (-) TimerEvent: {}
+[8.061098] (-) TimerEvent: {}
+[8.161964] (-) TimerEvent: {}
+[8.262712] (-) TimerEvent: {}
+[8.363417] (-) TimerEvent: {}
+[8.464454] (-) TimerEvent: {}
+[8.565495] (-) TimerEvent: {}
+[8.666401] (-) TimerEvent: {}
+[8.767181] (-) TimerEvent: {}
+[8.868124] (-) TimerEvent: {}
+[8.969377] (-) TimerEvent: {}
+[9.070231] (-) TimerEvent: {}
+[9.171122] (-) TimerEvent: {}
+[9.272222] (-) TimerEvent: {}
+[9.373140] (-) TimerEvent: {}
+[9.474001] (-) TimerEvent: {}
+[9.574913] (-) TimerEvent: {}
+[9.675941] (-) TimerEvent: {}
+[9.776859] (-) TimerEvent: {}
+[9.877809] (-) TimerEvent: {}
+[9.978758] (-) TimerEvent: {}
+[10.079865] (-) TimerEvent: {}
+[10.180769] (-) TimerEvent: {}
+[10.281620] (-) TimerEvent: {}
+[10.382475] (-) TimerEvent: {}
+[10.483427] (-) TimerEvent: {}
+[10.584411] (-) TimerEvent: {}
+[10.685412] (-) TimerEvent: {}
+[10.786331] (-) TimerEvent: {}
+[10.887322] (-) TimerEvent: {}
+[10.988344] (-) TimerEvent: {}
+[11.089392] (-) TimerEvent: {}
+[11.190327] (-) TimerEvent: {}
+[11.291162] (-) TimerEvent: {}
+[11.392108] (-) TimerEvent: {}
+[11.492960] (-) TimerEvent: {}
+[11.594044] (-) TimerEvent: {}
+[11.695192] (-) TimerEvent: {}
+[11.796205] (-) TimerEvent: {}
+[11.897081] (-) TimerEvent: {}
+[11.997953] (-) TimerEvent: {}
+[12.098979] (-) TimerEvent: {}
+[12.199999] (-) TimerEvent: {}
+[12.301053] (-) TimerEvent: {}
+[12.401893] (-) TimerEvent: {}
+[12.502637] (-) TimerEvent: {}
+[12.603373] (-) TimerEvent: {}
+[12.704053] (-) TimerEvent: {}
+[12.804952] (-) TimerEvent: {}
+[12.905725] (-) TimerEvent: {}
+[13.006456] (-) TimerEvent: {}
+[13.107104] (-) TimerEvent: {}
+[13.207858] (-) TimerEvent: {}
+[13.308571] (-) TimerEvent: {}
+[13.409440] (-) TimerEvent: {}
+[13.510080] (-) TimerEvent: {}
+[13.610903] (-) TimerEvent: {}
+[13.711626] (-) TimerEvent: {}
+[13.812406] (-) TimerEvent: {}
+[13.913124] (-) TimerEvent: {}
+[14.013767] (-) TimerEvent: {}
+[14.114399] (-) TimerEvent: {}
+[14.215072] (-) TimerEvent: {}
+[14.315752] (-) TimerEvent: {}
+[14.416808] (-) TimerEvent: {}
+[14.517514] (-) TimerEvent: {}
+[14.618175] (-) TimerEvent: {}
+[14.718749] (-) TimerEvent: {}
+[14.819332] (-) TimerEvent: {}
+[14.919953] (-) TimerEvent: {}
+[15.020529] (-) TimerEvent: {}
+[15.121165] (-) TimerEvent: {}
+[15.221893] (-) TimerEvent: {}
+[15.322622] (-) TimerEvent: {}
+[15.423305] (-) TimerEvent: {}
+[15.524025] (-) TimerEvent: {}
+[15.624699] (-) TimerEvent: {}
+[15.725417] (-) TimerEvent: {}
+[15.826055] (-) TimerEvent: {}
+[15.926650] (-) TimerEvent: {}
+[16.027288] (-) TimerEvent: {}
+[16.127976] (-) TimerEvent: {}
+[16.228611] (-) TimerEvent: {}
+[16.329290] (-) TimerEvent: {}
+[16.429853] (-) TimerEvent: {}
+[16.530367] (-) TimerEvent: {}
+[16.631003] (-) TimerEvent: {}
+[16.731763] (-) TimerEvent: {}
+[16.832464] (-) TimerEvent: {}
+[16.933072] (-) TimerEvent: {}
+[17.033795] (-) TimerEvent: {}
+[17.134468] (-) TimerEvent: {}
+[17.235124] (-) TimerEvent: {}
+[17.335666] (-) TimerEvent: {}
+[17.436311] (-) TimerEvent: {}
+[17.536996] (-) TimerEvent: {}
+[17.637687] (-) TimerEvent: {}
+[17.738233] (-) TimerEvent: {}
+[17.838922] (-) TimerEvent: {}
+[17.939558] (-) TimerEvent: {}
+[18.040250] (-) TimerEvent: {}
+[18.140898] (-) TimerEvent: {}
+[18.241630] (-) TimerEvent: {}
+[18.342332] (-) TimerEvent: {}
+[18.443019] (-) TimerEvent: {}
+[18.543579] (-) TimerEvent: {}
+[18.644311] (-) TimerEvent: {}
+[18.744983] (-) TimerEvent: {}
+[18.845766] (-) TimerEvent: {}
+[18.946420] (-) TimerEvent: {}
+[19.047078] (-) TimerEvent: {}
+[19.147689] (-) TimerEvent: {}
+[19.248431] (-) TimerEvent: {}
+[19.349106] (-) TimerEvent: {}
+[19.449777] (-) TimerEvent: {}
+[19.550497] (-) TimerEvent: {}
+[19.651141] (-) TimerEvent: {}
+[19.751784] (-) TimerEvent: {}
+[19.838485] (prp_project) StdoutLine: {'line': b'[ 83%] \x1b[32m\x1b[1mLinking CXX executable prp_project\x1b[0m\n'}
+[19.852006] (-) TimerEvent: {}
+[19.952551] (-) TimerEvent: {}
+[20.053268] (-) TimerEvent: {}
+[20.153927] (-) TimerEvent: {}
+[20.254595] (-) TimerEvent: {}
+[20.355195] (-) TimerEvent: {}
+[20.456006] (-) TimerEvent: {}
+[20.556848] (-) TimerEvent: {}
+[20.657551] (-) TimerEvent: {}
+[20.758211] (-) TimerEvent: {}
+[20.858919] (-) TimerEvent: {}
+[20.959575] (-) TimerEvent: {}
+[21.060231] (-) TimerEvent: {}
+[21.161000] (-) TimerEvent: {}
+[21.261668] (-) TimerEvent: {}
+[21.275600] (prp_project) StdoutLine: {'line': b'[100%] Built target prp_project\n'}
+[21.316704] (prp_project) CommandEnded: {'returncode': 0}
+[21.321412] (prp_project) JobProgress: {'identifier': 'prp_project', 'progress': 'install'}
+[21.344776] (prp_project) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/stanik/PRP/4_ros_w2/build/prp_project'], 'cwd': '/home/stanik/PRP/4_ros_w2/build/prp_project', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'stanik'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('WT_PROFILE_ID', '{4ff56d04-d9cf-57ea-bae2-ad396374e7e3}'), ('HOME', '/home/stanik'), ('OLDPWD', '/home/stanik/PRP'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/stanik/PRP/4_ros_w2/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'stanik'), ('NAME', 'Stanik-PC'), ('WSL_INTEROP', '/run/WSL/3883_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/d/Programs/SDK/Python/3.14/Scripts/:/mnt/d/Programs/SDK/Python/3.14/:/mnt/d/Programs/SDK/Java/jdk-liberica/bin/:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/d/Programs/VS Code/bin:/mnt/c/Program Files/dotnet/:/mnt/d/Programs/MATLAB/R2025b/bin:/mnt/d/Programs/WinSCP/:/mnt/d/Programs/MiKTeX/miktex/bin/x64/:/mnt/d/Programs/SDK/VisualStudio/CMake/bin:/mnt/d/Programs/SDK/Model/Ghostscript/bin:/mnt/d/Programs/SDK/Python/3.13/Scripts/:/mnt/d/Programs/SDK/Python/3.13/:/mnt/d/Programs/VirtualBox/:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/d/Programs/SDK/Node.js/:/mnt/d/Programs/Git/cmd:/mnt/d/Programs/GnuPG/bin:/mnt/c/Users/Stanik/scoop/apps/python313/current/Scripts:/mnt/c/Users/Stanik/scoop/apps/python313/current:/mnt/c/Users/Stanik/scoop/shims:/mnt/c/Users/Stanik/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/Stanik/AppData/Local/Python/bin:/mnt/c/Users/Stanik/AppData/Local/GitHubDesktop/bin:/mnt/c/Users/Stanik/AppData/Roaming/Python/Python314/Scripts:/mnt/c/Users/Stanik/AppData/Roaming/npm:/snap/bin'), ('WT_SESSION', '91303c43-b021-4ad5-b6fe-dc2d08c0cb39'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/stanik/PRP/4_ros_w2/install/prp_project:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/stanik/PRP/4_ros_w2/build/prp_project'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/stanik/PRP/4_ros_w2/install/prp_project:/opt/ros/humble'), ('WSLENV', 'WT_SESSION:WT_PROFILE_ID:')]), 'shell': False}
+[21.361925] (-) TimerEvent: {}
+[21.368394] (prp_project) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[21.370371] (prp_project) StdoutLine: {'line': b'-- Installing: /home/stanik/PRP/4_ros_w2/install/prp_project/lib/prp_project/prp_project\n'}
+[21.386476] (prp_project) StdoutLine: {'line': b'-- Set runtime path of "/home/stanik/PRP/4_ros_w2/install/prp_project/lib/prp_project/prp_project" to ""\n'}
+[21.387169] (prp_project) StdoutLine: {'line': b'-- Up-to-date: /home/stanik/PRP/4_ros_w2/install/prp_project/share/ament_index/resource_index/package_run_dependencies/prp_project\n'}
+[21.387441] (prp_project) StdoutLine: {'line': b'-- Up-to-date: /home/stanik/PRP/4_ros_w2/install/prp_project/share/ament_index/resource_index/parent_prefix_path/prp_project\n'}
+[21.388325] (prp_project) StdoutLine: {'line': b'-- Up-to-date: /home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/environment/ament_prefix_path.sh\n'}
+[21.389073] (prp_project) StdoutLine: {'line': b'-- Up-to-date: /home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/environment/ament_prefix_path.dsv\n'}
+[21.389520] (prp_project) StdoutLine: {'line': b'-- Up-to-date: /home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/environment/path.sh\n'}
+[21.389782] (prp_project) StdoutLine: {'line': b'-- Up-to-date: /home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/environment/path.dsv\n'}
+[21.389985] (prp_project) StdoutLine: {'line': b'-- Up-to-date: /home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/local_setup.bash\n'}
+[21.390208] (prp_project) StdoutLine: {'line': b'-- Up-to-date: /home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/local_setup.sh\n'}
+[21.390476] (prp_project) StdoutLine: {'line': b'-- Up-to-date: /home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/local_setup.zsh\n'}
+[21.390884] (prp_project) StdoutLine: {'line': b'-- Up-to-date: /home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/local_setup.dsv\n'}
+[21.391273] (prp_project) StdoutLine: {'line': b'-- Installing: /home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/package.dsv\n'}
+[21.391893] (prp_project) StdoutLine: {'line': b'-- Up-to-date: /home/stanik/PRP/4_ros_w2/install/prp_project/share/ament_index/resource_index/packages/prp_project\n'}
+[21.392091] (prp_project) StdoutLine: {'line': b'-- Up-to-date: /home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/cmake/prp_projectConfig.cmake\n'}
+[21.392218] (prp_project) StdoutLine: {'line': b'-- Up-to-date: /home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/cmake/prp_projectConfig-version.cmake\n'}
+[21.392325] (prp_project) StdoutLine: {'line': b'-- Up-to-date: /home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/package.xml\n'}
+[21.396711] (prp_project) CommandEnded: {'returncode': 0}
+[21.443100] (prp_project) JobEnded: {'identifier': 'prp_project', 'rc': 0}
+[21.446693] (-) EventReactorShutdown: {}

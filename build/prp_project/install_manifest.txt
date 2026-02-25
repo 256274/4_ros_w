@@ -1,0 +1,16 @@
+/home/stanik/PRP/4_ros_w2/install/prp_project/lib/prp_project/prp_project
+/home/stanik/PRP/4_ros_w2/install/prp_project/share/ament_index/resource_index/package_run_dependencies/prp_project
+/home/stanik/PRP/4_ros_w2/install/prp_project/share/ament_index/resource_index/parent_prefix_path/prp_project
+/home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/environment/ament_prefix_path.sh
+/home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/environment/ament_prefix_path.dsv
+/home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/environment/path.sh
+/home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/environment/path.dsv
+/home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/local_setup.bash
+/home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/local_setup.sh
+/home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/local_setup.zsh
+/home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/local_setup.dsv
+/home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/package.dsv
+/home/stanik/PRP/4_ros_w2/install/prp_project/share/ament_index/resource_index/packages/prp_project
+/home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/cmake/prp_projectConfig.cmake
+/home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/cmake/prp_projectConfig-version.cmake
+/home/stanik/PRP/4_ros_w2/install/prp_project/share/prp_project/package.xml

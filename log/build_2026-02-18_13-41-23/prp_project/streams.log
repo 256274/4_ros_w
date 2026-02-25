@@ -1,0 +1,21 @@
+[0.015s] Invoking command in '/home/stanik/PRP/4_ros_w2/build/prp_project': /usr/bin/cmake /home/stanik/PRP/4_ros_w2 -DCMAKE_INSTALL_PREFIX=/home/stanik/PRP/4_ros_w2/install/prp_project
+[4.103s] [31mCMake Error at CMakeLists.txt:8 (find_package):
+[4.103s]   By not providing "Findament_cmake.cmake" in CMAKE_MODULE_PATH this project
+[4.104s]   has asked CMake to find a package configuration file provided by
+[4.104s]   "ament_cmake", but CMake did not find one.
+[4.104s] 
+[4.104s]   Could not find a package configuration file provided by "ament_cmake" with
+[4.104s]   any of the following names:
+[4.104s] 
+[4.104s]     ament_cmakeConfig.cmake
+[4.104s]     ament_cmake-config.cmake
+[4.104s] 
+[4.104s]   Add the installation prefix of "ament_cmake" to CMAKE_PREFIX_PATH or set
+[4.104s]   "ament_cmake_DIR" to a directory containing one of the above files.  If
+[4.104s]   "ament_cmake" provides a separate development package or SDK, be sure it
+[4.104s]   has been installed.
+[4.105s] 
+[4.105s] [0m
+[4.105s] -- Configuring incomplete, errors occurred!
+[4.105s] See also "/home/stanik/PRP/4_ros_w2/build/prp_project/CMakeFiles/CMakeOutput.log".
+[4.108s] Invoked command in '/home/stanik/PRP/4_ros_w2/build/prp_project' returned '1': /usr/bin/cmake /home/stanik/PRP/4_ros_w2 -DCMAKE_INSTALL_PREFIX=/home/stanik/PRP/4_ros_w2/install/prp_project
